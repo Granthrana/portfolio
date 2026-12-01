@@ -1,0 +1,78 @@
+/* EdBytes Milestone 2 - Granth Rana portfolio */
+:root {
+  color-scheme: light;
+  --ink: #17233b;
+  --muted: #5e6b80;
+  --blue: #2458d3;
+  --blue-dark: #173c99;
+  --paper: #f5f7fc;
+  --line: #dce4f2;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.site-header {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 22px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.brand { color: var(--ink); font-size: 1.5rem; font-weight: 850; text-decoration: none; letter-spacing: -1px; }
+.brand span, .hero h1 span { color: var(--blue); }
+nav { display: flex; flex-wrap: wrap; gap: 22px; }
+nav a, .profile-links a { color: var(--muted); text-decoration: none; font-weight: 650; }
+nav a:hover, .profile-links a:hover { color: var(--blue); }
+main { max-width: 1100px; margin: 0 auto; padding: 10px 28px 60px; }
+.hero {
+  padding: clamp(54px, 10vw, 112px) clamp(24px, 7vw, 78px);
+  border-radius: 28px;
+  background: linear-gradient(120deg, #e8efff, #fff 68%);
+  border: 1px solid var(--line);
+}
+.eyebrow { margin: 0 0 10px; color: var(--blue); font-size: .78rem; font-weight: 800; letter-spacing: 1.5px; }
+.hero h1 { margin: 0; max-width: 800px; font-size: clamp(2.4rem, 7vw, 4.8rem); line-height: 1.08; letter-spacing: -2.5px; }
+.hero-copy { max-width: 650px; margin: 24px 0 28px; color: var(--muted); font-size: 1.12rem; }
+.primary-link {
+  display: inline-flex; gap: 18px; align-items: center; padding: 12px 19px;
+  border-radius: 12px; background: var(--blue); color: white; text-decoration: none; font-weight: 700;
+}
+.primary-link:hover { background: var(--blue-dark); }
+.content-section { padding: 72px 0 0; }
+.section-heading { margin-bottom: 20px; }
+.section-heading h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -1px; }
+.about-panel, .project-card {
+  padding: clamp(22px, 4vw, 36px); background: white; border: 1px solid var(--line);
+  border-radius: 20px; box-shadow: 0 12px 35px rgba(31, 55, 100, .045);
+}
+.about-panel p { max-width: 850px; margin: 0 0 15px; color: var(--muted); }
+.skill-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.skill-list span { padding: 7px 13px; border-radius: 999px; background: #edf2ff; color: var(--blue-dark); font-size: .9rem; font-weight: 700; }
+.project-card { max-width: 820px; }
+.project-topline { display: flex; justify-content: space-between; color: var(--blue); font-size: .78rem; font-weight: 800; letter-spacing: 1px; }
+.project-number { color: #8b98ad; }
+.project-card h3 { margin: 20px 0 12px; font-size: clamp(1.35rem, 3vw, 1.8rem); line-height: 1.3; }
+.project-card p { color: var(--muted); }
+.project-detail { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+.project-detail strong { color: var(--ink); }
+.project-note { margin-bottom: 0; font-size: .88rem; font-style: italic; }
+.profile-links { display: flex; flex-wrap: wrap; gap: 14px; }
+.profile-links a { padding: 13px 18px; background: white; border: 1px solid var(--line); border-radius: 12px; }
+footer { max-width: 1100px; margin: 0 auto; padding: 24px 28px 38px; color: #7b879a; font-size: .9rem; border-top: 1px solid var(--line); }
+:focus-visible { outline: 3px solid #154c79; outline-offset: 4px; border-radius: 4px; }
+@media (max-width: 600px) {
+  .site-header { align-items: flex-start; padding: 18px 20px; flex-direction: column; }
+  nav { gap: 16px; }
+  main { padding: 8px 18px 46px; }
+  .hero { border-radius: 20px; padding: 48px 23px; }
+  .hero h1 { letter-spacing: -1.5px; }
+  .content-section { padding-top: 52px; }
+  footer { padding-left: 20px; padding-right: 20px; }
+}
